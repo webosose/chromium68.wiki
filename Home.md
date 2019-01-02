@@ -19,5 +19,5 @@ From this release onward, webOS OSE supports 2 versions of webengine: chromium53
 * ​Follow remaining instructions on above link to build image
 
 ## What is not complete in chromium68:
-Some features are still not fully complete around First Meaningful Paint(FMP) & IME.
+Some features are still not fully complete around IME.
  
